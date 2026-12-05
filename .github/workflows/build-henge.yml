@@ -95,7 +95,7 @@ jobs:
 
       - name: Build the engine
         working-directory: Henge
-        run: chmod +x tl/shim/tools/hk_symbols.sh && make ios-lib
+        run: find . -name '*.sh' -exec chmod +x {} + && make ios-lib
 
       - name: Package Henge.ipa
         working-directory: Henge
